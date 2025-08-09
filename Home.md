@@ -56,7 +56,6 @@
 52. QA, QC and QE (Software Testing - Session 52)
 53. Test Artifacts alias Test Deliverables (Terminology - Session 53)
 # Section 4: Software Development Life Cycle (SDLC)
-Play
 54. Software Development Life Cycle (Software Testing - Session 54)
 55. SDLC Models (Software Testing - Session 55)
 56. Waterfall Model (Software Testing - Session 56)
