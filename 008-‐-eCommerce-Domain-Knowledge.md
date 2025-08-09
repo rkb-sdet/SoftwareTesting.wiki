@@ -1,19 +1,19 @@
 # Session 8: eCommerce Domain Knowledge
 
-## 📌 Overview
+## Overview
 
 This session covers critical **e-commerce domain knowledge** essential for software testers. It explores the purpose of e-commerce, different types of e-commerce business and revenue models, real-world examples, and the key terminology you must know to understand and test modern e-commerce applications effectively.
 
 ***
 
-## 🧠 Key Concepts
+## Key Concepts
 
 - **E-commerce Purpose:** Buying and selling goods and services online.
 - **Domain Knowledge Importance:** Understanding domain details helps testers grasp the client’s application and identify functional requirements and potential defects.
 
 ***
 
-## 🛒 Types of E-commerce Application Models
+## Types of E-commerce Application Models
 
 ### By Business Model
 
@@ -44,7 +44,7 @@ This session covers critical **e-commerce domain knowledge** essential for softw
 
 ***
 
-## 🏪 Example E-commerce Applications
+## Example E-commerce Applications
 
 - **Amazon/Flipkart**: General goods marketplace, multiple sellers.
 - **Myntra/Zalando**: Fashion-specific.
@@ -54,7 +54,7 @@ This session covers critical **e-commerce domain knowledge** essential for softw
 
 ***
 
-## 🔑 E-commerce Terminology Cheat Sheet
+## E-commerce Terminology Cheat Sheet
 
 | Term | Explanation |
 | :-- | :-- |
@@ -80,7 +80,7 @@ This session covers critical **e-commerce domain knowledge** essential for softw
 
 ***
 
-## 🪧 Useful Diagrams
+## Useful Diagrams
 
 ### 1. **E-commerce Business Models**
 
@@ -110,7 +110,7 @@ sequenceDiagram
 
 ***
 
-## ✅ Best Practices for E-commerce Domain Testing
+## Best Practices for E-commerce Domain Testing
 
 - **Understand the business logic:** Always map requirements to the specific business/revenue model.
 - **Explore competitor apps:** Compare feature behavior for defect detection and user experience benchmarking.
@@ -121,7 +121,7 @@ sequenceDiagram
 
 ***
 
-## 📍 Key Takeaways
+## Key Takeaways
 
 - Different e-commerce models mean different **architecture, flows, and test cases**.
 - **Revenue and business models** dictate user journey and platform features.
@@ -135,4 +135,3 @@ sequenceDiagram
 
 <div style="text-align: center">⁂</div>
 
-[^1]: paste.txt
