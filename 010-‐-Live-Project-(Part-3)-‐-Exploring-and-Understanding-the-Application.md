@@ -1,7 +1,3 @@
-<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" style="height:64px;margin-right:32px"/>
-
-## Session 10 – Live Project (Part 3)
-
 ### Exploring and Understanding the Application: TutorialsNinja
 
 This session continues the detailed exploration of the TutorialsNinja e-commerce demo application, focusing on understanding functional flows beyond login, search, product display, compare, and wishlist, as covered in previous sessions. The objective is identifying and mapping all remaining features, navigation possibilities, and possible client queries—forming a practical inventory for test coverage.[^1]
@@ -73,16 +69,11 @@ This session continues the detailed exploration of the TutorialsNinja e-commerce
 
 The following mind map visually organizes the session’s explored topics, detailed sub-functions, and identified queries. This can be referenced to cover all flows in future test cases and communications.
 
-![Mind map for Session 10: Live Project Part 3 - Exploring and Understanding the Application](https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/4343015092bccfac464fd6cd9dfccd94/8ed91bd1-169a-46eb-bb2d-4d318e9a1ffd/efd113f9.png)
-
-Mind map for Session 10: Live Project Part 3 - Exploring and Understanding the Application
+![Mind map for Session 10: Live Project Part 3 - Exploring and Understanding the Application](https://github.com/user-attachments/assets/79665f04-d21e-4bd3-92ec-a314c56b1cce)
+)
 
 ***
 
 This approach ensures **full coverage of functionality** and documentation of all feature behaviors, navigation paths, data requirements, and outstanding questions while building a robust base for both manual and automated test plan designs.
 
 <div style="text-align: center">⁂</div>
-
-[^1]: paste.txt
-
-[^2]: TutorialsNinja.jpg
