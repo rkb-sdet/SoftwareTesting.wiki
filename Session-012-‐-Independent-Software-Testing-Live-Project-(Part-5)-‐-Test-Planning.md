@@ -23,7 +23,9 @@ This session focuses on creating a **test plan document** for an e-commerce web 
   - Tools
   - Risks and Mitigations
   - Approvals
-  - Finalized Test Plan
+- [Finalized Test Plan](https://drive.google.com/file/d/19ZGWOyBk4-4GMhoiW4dUvDraEXmBsdAX/view)
+
+
 
 ***
 ### Project Recap and Progression
