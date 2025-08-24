@@ -12,7 +12,7 @@
 9. Session 9 - Live Project (Part 2) - Exploring and Understanding the Application
 10. Session 10 - Live Project (Part 3) - Exploring and Understanding the Application
 11. Session 11 - Live Project (Part 4) - Exploring and Understanding the Application
-12. Session 12 - Independent Software Testing Live Project (Part 5) - Test Planning
+12. Session 12 - [Independent Software Testing Live Project (Part 5) - Test Planning](https://github.com/rkb-sdet/SoftwareTesting/wiki/012-%E2%80%90-Independent-Software-Testing-Live-Project-(Part-5)-%E2%80%90-Test-Planning)
 13. Session 13 - Independent Software Testing Live Project (Part 6) - Test Scenarios
 14. Session 14 - Live Project (Part 7) - Test Cases Template
 15. Session 15 - Live Project (Part 8) - Test Cases for Registration Form
