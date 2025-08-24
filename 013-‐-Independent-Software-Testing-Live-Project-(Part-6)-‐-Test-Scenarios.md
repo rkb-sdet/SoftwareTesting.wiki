@@ -1,6 +1,6 @@
 # 📘 Session 13 – Independent Software Testing (Live Project Part 6)
 
-**Topic: Test Scenarios**
+**Topic: Test Scenarios** -
 
 ***
 
