@@ -9,12 +9,12 @@
 # Section 2: Software Testing Live Project & UI Testing Checklist & Defect Life Cycle
 7. Session 7 - [Live Project (Part 1) - How a Project begins](https://github.com/rkb-sdet/SoftwareTesting/wiki/007-%E2%80%90-Live-Project-(Part-1)-%E2%80%90-How-a-Project-begins)
 8. Session 8 - [eCommerce Domain Knowledge](https://github.com/rkb-sdet/SoftwareTesting/wiki/008-%E2%80%90-eCommerce-Domain-Knowledge)
-9. Session 9 - Live Project (Part 2) - Exploring and Understanding the Application
-10. Session 10 - Live Project (Part 3) - Exploring and Understanding the Application
-11. Session 11 - Live Project (Part 4) - Exploring and Understanding the Application
+9. Session 9 - [Live Project (Part 2) - Exploring and Understanding the Application](https://github.com/rkb-sdet/SoftwareTesting/wiki/009-%E2%80%93-Project-Part-2:-Exploring-and-Understanding-the-Application)
+10. Session 10 - [Live Project (Part 3) - Exploring and Understanding the Application](https://github.com/rkb-sdet/SoftwareTesting/wiki/010-%E2%80%90-Live-Project-(Part-3)-%E2%80%90-Exploring-and-Understanding-the-Application)
+11. Session 11 - [Live Project (Part 4) - Exploring and Understanding the Application](https://github.com/rkb-sdet/SoftwareTesting/wiki/011-%E2%80%90-Live-Project-(Part-4)-%E2%80%90-Exploring-and-Understanding-the-Application)
 12. Session 12 - [Independent Software Testing Live Project (Part 5) - Test Planning](https://github.com/rkb-sdet/SoftwareTesting/wiki/012-%E2%80%90-Independent-Software-Testing-Live-Project-(Part-5)-%E2%80%90-Test-Planning)
-13. Session 13 - Independent Software Testing Live Project (Part 6) - Test Scenarios
-14. Session 14 - Live Project (Part 7) - Test Cases Template
+13. Session 13 - [Independent Software Testing Live Project (Part 6) - Test Scenarios](https://github.com/rkb-sdet/SoftwareTesting/wiki/013-%E2%80%90-Independent-Software-Testing-Live-Project-(Part-6)-%E2%80%90-Test-Scenarios)
+14. Session 14 - [Live Project (Part 7) - Test Cases Template](https://github.com/rkb-sdet/SoftwareTesting/wiki/014-%E2%80%93-Live-Project-(Part-7)-%E2%80%93-Test-Cases-Template)
 15. Session 15 - Live Project (Part 8) - Test Cases for Registration Form
 16. Session 16 - Live Project (Part 9) - Test Cases for Login
 17. Session 17 - Live Project (Part 10) - Test Cases for Logout Functionality
